@@ -1,10 +1,12 @@
 @use "variables/decaf.scss" as *;
 
-html,
-body,
-* {
-  font-family: var(--dcf-font-family);
-  font-style: normal;
+@media screen {
+  html,
+  body,
+  * {
+    font-family: var(--dcf-font-family);
+    font-style: normal;
+  }
 }
 
 // =================== Text Sizes =================== //
