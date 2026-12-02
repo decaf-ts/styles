@@ -123,13 +123,16 @@
   --dcf-color-gray-1: #f5f5f5;
   --dcf-color-gray-2: #e9eaeb;
   --dcf-color-gray-3: #d5d7da;
-  --dcf-color-gray-4: #98a2b3;
+  --dcf-color-gray-4: #b3b3b3;
   --dcf-color-gray-5: #535862;
   --dcf-color-gray-6: #475467;
   --dcf-color-gray-7: #414651;
   --dcf-color-gray-8: #182230;
   --dcf-color-gray-9: #101828;
   --dcf-color-gray-10: #0c111d;
+
+  // ionic outlined fields border color override
+  --ion-color-step-300: var(--dcf-color-gray-4);
 }
 
 // Ionic variable overrides
