@@ -61,6 +61,14 @@ ion-app {
     --highlight-color-invalid: var(--dcf-color-danger) !important;
     --highlight-color-valid: var(--dcf-color-primary) !important;
   }
+  // ion-input keeps Ionic's success border on focus; textarea and select lose it to the theme's
+  // grey border and primary highlight, so restore it here (!important beats the textarea block above)
+  ion-textarea.has-focus.ion-valid,
+  ion-select.has-focus.ion-valid,
+  ion-select.select-expanded.ion-valid {
+    --highlight-color: var(--dcf-color-success) !important;
+    --border-color: var(--dcf-color-success) !important;
+  }
   ion-select,
   ion-textarea,
   ion-radio-group,
