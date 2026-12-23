@@ -1,6 +1,4 @@
 ![Banner](./workdocs/assets/decaf-logo.svg)
-## Typescript Template
+## @decaf-ts/styles
 
-This repository is meant to provide an enterprise template for any standard Typescript project
-
-> Release docs refreshed on 2025-11-26. See [workdocs/reports/RELEASE_NOTES.md](./workdocs/reports/RELEASE_NOTES.md) for ticket summaries.
+Sass design tokens and utility stylesheets shared by decaf-ts web applications: CSS custom properties, Ionic theme token overrides, grid/flex/width/spacing/visibility/typography utilities, animations and dark-palette rules.
